@@ -1,0 +1,7 @@
+.DS_Store
+*.o
+*.out
+
+# Local build outputs
+project1_kingdom_feed/kingdom_feed
+project2_syntax_sprints/syntax_sprints

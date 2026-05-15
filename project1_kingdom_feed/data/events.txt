@@ -1,0 +1,13 @@
+# Format ideas for you to parse:
+# POST,id,author,message,priority
+# ENEMY,type,name,hp
+# TOWER,type,name,damage
+# ATTACK,towerName,enemyName
+# UNDO
+POST,1,dara,templates make more sense once I see them in a real class,3
+ENEMY,orc,Gorbag,40
+TOWER,archer,NorthWall,12
+ATTACK,NorthWall,Gorbag
+POST,2,ta,remember to delete every object created with new,5
+UNDO
+
