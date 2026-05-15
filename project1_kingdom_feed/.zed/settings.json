@@ -1,0 +1,11 @@
+{
+  "lsp": {
+    "clangd": {
+      "binary": {
+        "arguments": [
+          "--query-driver=C:/ProgramData/mingw64/mingw64/bin/g++.exe,C:/ProgramData/mingw64/mingw64/bin/gcc.exe,C:/ProgramData/mingw64/mingw64/bin/*"
+        ]
+      }
+    }
+  }
+}

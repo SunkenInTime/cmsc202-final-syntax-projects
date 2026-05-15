@@ -1,0 +1,42 @@
+[
+  {
+    "directory": "E:/Projects/cmsc202-final-syntax-projects/project1_kingdom_feed",
+    "command": "C:/ProgramData/mingw64/mingw64/bin/g++.exe -Wall -Wextra -std=c++11 -g -Iinclude -c src/main.cpp -o src/main.o",
+    "file": "E:/Projects/cmsc202-final-syntax-projects/project1_kingdom_feed/src/main.cpp"
+  },
+  {
+    "directory": "E:/Projects/cmsc202-final-syntax-projects/project1_kingdom_feed",
+    "command": "C:/ProgramData/mingw64/mingw64/bin/g++.exe -Wall -Wextra -std=c++11 -g -Iinclude -c src/Post.cpp -o src/Post.o",
+    "file": "E:/Projects/cmsc202-final-syntax-projects/project1_kingdom_feed/src/Post.cpp"
+  },
+  {
+    "directory": "E:/Projects/cmsc202-final-syntax-projects/project1_kingdom_feed",
+    "command": "C:/ProgramData/mingw64/mingw64/bin/g++.exe -Wall -Wextra -std=c++11 -g -Iinclude -c src/Feed.cpp -o src/Feed.o",
+    "file": "E:/Projects/cmsc202-final-syntax-projects/project1_kingdom_feed/src/Feed.cpp"
+  },
+  {
+    "directory": "E:/Projects/cmsc202-final-syntax-projects/project1_kingdom_feed",
+    "command": "C:/ProgramData/mingw64/mingw64/bin/g++.exe -Wall -Wextra -std=c++11 -g -Iinclude -c src/Enemy.cpp -o src/Enemy.o",
+    "file": "E:/Projects/cmsc202-final-syntax-projects/project1_kingdom_feed/src/Enemy.cpp"
+  },
+  {
+    "directory": "E:/Projects/cmsc202-final-syntax-projects/project1_kingdom_feed",
+    "command": "C:/ProgramData/mingw64/mingw64/bin/g++.exe -Wall -Wextra -std=c++11 -g -Iinclude -c src/Orc.cpp -o src/Orc.o",
+    "file": "E:/Projects/cmsc202-final-syntax-projects/project1_kingdom_feed/src/Orc.cpp"
+  },
+  {
+    "directory": "E:/Projects/cmsc202-final-syntax-projects/project1_kingdom_feed",
+    "command": "C:/ProgramData/mingw64/mingw64/bin/g++.exe -Wall -Wextra -std=c++11 -g -Iinclude -c src/Tower.cpp -o src/Tower.o",
+    "file": "E:/Projects/cmsc202-final-syntax-projects/project1_kingdom_feed/src/Tower.cpp"
+  },
+  {
+    "directory": "E:/Projects/cmsc202-final-syntax-projects/project1_kingdom_feed",
+    "command": "C:/ProgramData/mingw64/mingw64/bin/g++.exe -Wall -Wextra -std=c++11 -g -Iinclude -c src/ArcherTower.cpp -o src/ArcherTower.o",
+    "file": "E:/Projects/cmsc202-final-syntax-projects/project1_kingdom_feed/src/ArcherTower.cpp"
+  },
+  {
+    "directory": "E:/Projects/cmsc202-final-syntax-projects/project1_kingdom_feed",
+    "command": "C:/ProgramData/mingw64/mingw64/bin/g++.exe -Wall -Wextra -std=c++11 -g -Iinclude -c src/GameException.cpp -o src/GameException.o",
+    "file": "E:/Projects/cmsc202-final-syntax-projects/project1_kingdom_feed/src/GameException.cpp"
+  }
+]
